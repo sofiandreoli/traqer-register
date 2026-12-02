@@ -1,0 +1,394 @@
+[
+ {
+  "clave": "TES-1",
+  "titulo": "Acuerdo de trabajo",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-1"
+ },
+ {
+  "clave": "TES-2",
+  "titulo": "Entender el problema",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-2"
+ },
+ {
+  "clave": "TES-3",
+  "titulo": "Entrevistas con Urudata",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-3"
+ },
+ {
+  "clave": "TES-4",
+  "titulo": "Síntesis y definición del producto",
+  "estado": "In Progress",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-4"
+ },
+ {
+  "clave": "TES-6",
+  "titulo": "Armar el seguimiento de métricas",
+  "estado": "Done",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-6"
+ },
+ {
+  "clave": "TES-7",
+  "titulo": "Configurar Clockify con tipos de tarea y clave de card",
+  "estado": "Done",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-7"
+ },
+ {
+  "clave": "TES-8",
+  "titulo": "Definir objetivos de proyecto y académicos",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-8"
+ },
+ {
+  "clave": "TES-9",
+  "titulo": "Definir inner loop y outer loop",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-9"
+ },
+ {
+  "clave": "TES-10",
+  "titulo": "Definir estrategia de ramas",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-10"
+ },
+ {
+  "clave": "TES-11",
+  "titulo": "Definir metodología ágil",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-11"
+ },
+ {
+  "clave": "TES-12",
+  "titulo": "Entender el contexto",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-12"
+ },
+ {
+  "clave": "TES-13",
+  "titulo": "Crear Miro del problema",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-13"
+ },
+ {
+  "clave": "TES-14",
+  "titulo": "Documentar problema, supuestos y restricciones",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-14"
+ },
+ {
+  "clave": "TES-15",
+  "titulo": "Preparar guías de entrevista",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-15"
+ },
+ {
+  "clave": "TES-16",
+  "titulo": "Pedir entrevistas y acceso a datos a Urudata por Teams",
+  "estado": "Done",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-16"
+ },
+ {
+  "clave": "TES-17",
+  "titulo": "Entrevista a gerencia",
+  "estado": "Done",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-17"
+ },
+ {
+  "clave": "TES-18",
+  "titulo": "Entrevista a administración",
+  "estado": "Done",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-18"
+ },
+ {
+  "clave": "TES-20",
+  "titulo": "Cargar hallazgos en Notion y en el Miro",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-20"
+ },
+ {
+  "clave": "TES-21",
+  "titulo": "Mapa de procesos a alto nivel",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-21"
+ },
+ {
+  "clave": "TES-22",
+  "titulo": "Priorizar dolores y cerrar la definición del problema",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-22"
+ },
+ {
+  "clave": "TES-23",
+  "titulo": "Definir objetivos de producto con línea base",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-23"
+ },
+ {
+  "clave": "TES-24",
+  "titulo": "Elegir nombre del producto",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-24"
+ },
+ {
+  "clave": "TES-25",
+  "titulo": "Armar el Product Backlog inicial priorizado",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-25"
+ },
+ {
+  "clave": "TES-31",
+  "titulo": "Preparar entrevista gerencia",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-31"
+ },
+ {
+  "clave": "TES-32",
+  "titulo": "Preparar entrevista administracion",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-32"
+ },
+ {
+  "clave": "TES-33",
+  "titulo": "Idear soluciones",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-33"
+ },
+ {
+  "clave": "TES-34",
+  "titulo": "Priorizar y decidir en base a las soluciones",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-34"
+ },
+ {
+  "clave": "TES-35",
+  "titulo": "Propuesta y validación con Urudata",
+  "estado": "In Progress",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-35"
+ },
+ {
+  "clave": "TES-36",
+  "titulo": "Armar el system design",
+  "estado": "Done",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-36"
+ },
+ {
+  "clave": "TES-37",
+  "titulo": "Hacer el prototipo",
+  "estado": "In Progress",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-37"
+ },
+ {
+  "clave": "TES-38",
+  "titulo": "Armar la propuesta",
+  "estado": "In Progress",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-38"
+ },
+ {
+  "clave": "TES-39",
+  "titulo": "Presentar la propuesta a Urudata",
+  "estado": "Backlog",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-39"
+ },
+ {
+  "clave": "TES-40",
+  "titulo": "Aplicar el feedback de Urudata",
+  "estado": "Backlog",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-40"
+ },
+ {
+  "clave": "TES-41",
+  "titulo": "Análisis arquitectónico de cada propuesta",
+  "estado": "Done",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-41"
+ },
+ {
+  "clave": "TES-42",
+  "titulo": "Épicas, requerimientos y priorización de cada propuesta",
+  "estado": "Done",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-42"
+ },
+ {
+  "clave": "TES-43",
+  "titulo": "Roadmap y detalle de cada iteración",
+  "estado": "Done",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-43"
+ },
+ {
+  "clave": "TES-44",
+  "titulo": "Plan de riesgos",
+  "estado": "Done",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-44"
+ },
+ {
+  "clave": "TES-45",
+  "titulo": "IA para desarrollo",
+  "estado": "Done",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-45"
+ },
+ {
+  "clave": "TES-46",
+  "titulo": "Artifact con métricas de seguimiento",
+  "estado": "Done",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-46"
+ },
+ {
+  "clave": "TES-47",
+  "titulo": "Crear y orgnaizar el notion",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-47"
+ },
+ {
+  "clave": "TES-48",
+  "titulo": "Herramientas y entorno de trabajo",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-48"
+ },
+ {
+  "clave": "TES-49",
+  "titulo": "Crear y organizar el Notion",
+  "estado": "Done",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-49"
+ },
+ {
+  "clave": "TES-50",
+  "titulo": "Crear el Jira",
+  "estado": "Done",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-50"
+ },
+ {
+  "clave": "TES-51",
+  "titulo": "Pasar la documentación de Notion al repositorio de GitHub",
+  "estado": "Done",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-51"
+ },
+ {
+  "clave": "TES-52",
+  "titulo": "Primera revisión",
+  "estado": "Backlog",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-52"
+ },
+ {
+  "clave": "TES-53",
+  "titulo": "Organizar qué vamos a mostrar en la primera revisión",
+  "estado": "To Do",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-53"
+ },
+ {
+  "clave": "TES-54",
+  "titulo": "Juntar y organizar las métricas para la primera revisión",
+  "estado": "To Do",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-54"
+ },
+ {
+  "clave": "TES-55",
+  "titulo": "Hacer la presentación de la primera revisión",
+  "estado": "To Do",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-55"
+ },
+ {
+  "clave": "TES-56",
+  "titulo": "Hacer el guion de la primera revisión",
+  "estado": "To Do",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-56"
+ }
+]

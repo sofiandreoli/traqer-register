@@ -1,15 +1,9 @@
 # traqer-register
 
-What the traqer-skills plugin measures: one line per `/refine`, `/deliver`, `/fix-pr` and `/retro`
-(date, sprint, ticket, story points, duration, tokens, cost, result and PR).
+| Carpeta | Qué hay |
+|---|---|
+| [`register/`](register/README.md) | Lo que mide el plugin traqer-skills: una línea por cada `/refine`, `/deliver`, `/fix-pr` y `/retro` |
+| [`dashboard/`](dashboard/README.md) | El dashboard de métricas de traQer: horas de Clockify, cards de Jira y uso de IA |
 
-```
-team.json                  the people who use the plugin (the `person` of each ~/.traqer-skills/config.json)
-<project>/<person>.jsonl   one file per person for each product repo, named after the repo
-```
-
-The plugin writes and pushes these files by itself: each person only writes their own, straight to
-`main`. Never edit someone else's file. `/sprint-report` reads the folder of the repo it runs in.
-
-To join: clone this repo, add your name to `team.json`, and point `register_dir` in
-`~/.traqer-skills/config.json` at the clone.
+`register_dir`, en `~/.traqer-skills/config.json`, tiene que apuntar a la carpeta `register/` del
+clone, no a la raíz.

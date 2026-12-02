@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Métricas traQer</title>
+<style>
+  :root {
+    --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-anthropic-serif: Georgia, "Times New Roman", serif;
+    --cds-font-size-title: 1.9rem; --cds-font-size-heading: 1.15rem; --cds-font-size-caption: .8rem;
+    --cds-font-weight-medium: 600;
+    --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-xl: 32px;
+    --cds-pad-xs: 6px; --cds-pad-sm: 10px; --cds-pad-lg: 16px;
+    --cds-radius: 8px;
+    --color-bg: #faf9f6; --color-fg: #1f1e1b; --color-fg-muted: #6b6860; --color-panel: #ffffff;
+    --color-border-line: #e4e1d9; --color-ok: #2e7d4f; --color-warn: #a66a00; --color-bad: #b3261e;
+    --tq-serie: #4a6fa5;
+    --cds-text-secondary: #6b6860; --cds-chart-axis: #c9c5bb; --cds-chart-grid: #ece9e2;
+    --cds-chart-muted: #b9b4a8; --cds-chart-reference: #6b6860;
+    --cds-surface-popover: #ffffff; --cds-border: #e4e1d9; --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-bg: #1c1b19; --color-fg: #ecebe6; --color-fg-muted: #a19e95; --color-panel: #262522;
+      --color-border-line: #3a3833; --color-ok: #5cb87f; --color-warn: #d9a03f; --color-bad: #ef6b60;
+      --tq-serie: #7d9fd4;
+      --cds-text-secondary: #a19e95; --cds-chart-axis: #4a4842; --cds-chart-grid: #33312d;
+      --cds-chart-muted: #6d695f; --cds-chart-reference: #a19e95;
+      --cds-surface-popover: #2c2b28; --cds-border: #3a3833; --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.5);
+    }
+  }
+  body { margin: 0; background: var(--color-bg); color: var(--color-fg); }
+  .tq-page { max-width: 1080px; margin: 0 auto; padding: 32px 16px 48px; }
+  .dash-skeleton { opacity: .5; }
+</style>
+</head>
+<body>
+<main class="tq-page">
+<style>
+  .tq { display: grid; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .tq-head { display: grid; gap: var(--cds-gap-sm); }
+  .tq-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .tq-lede { margin: 0; max-width: 68ch; line-height: 1.5; color: var(--color-fg); }
+  .tq-cut { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .tq-section { display: grid; gap: var(--cds-gap-md); }
+  .tq-h2 { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); text-wrap: balance; }
+  .tq-sub { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); max-width: 70ch; line-height: 1.45; }
+  .tq-sub.tq-full { max-width: none; }
+  .tq-tiles { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+  .tq-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-xs); align-content: start; min-width: 0; }
+  .tq-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); letter-spacing: .02em; }
+  .tq-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; min-height: 1.1em; }
+  .tq-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.4; }
+  .tq-good { color: var(--color-ok); }
+  .tq-warn { color: var(--color-warn); }
+  .tq-bad { color: var(--color-bad); }
+  .tq-grid2 { display: grid; gap: var(--cds-gap-xl); grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+  .tq-grid2 > * { min-width: 0; }
+  .tq-chart { position: relative; min-height: 240px; }
+  .tq-chart svg { display: block; width: 100%; overflow: visible; }
+  .tq-chart .tick text, .tq-axis-label { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .tq-chart .domain { stroke: var(--cds-chart-axis); }
+  .tq-chart .tick line { stroke: var(--cds-chart-grid); }
+  .tq-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tq-tip b { font-weight: var(--cds-font-weight-medium); }
+  .tq-tablewrap { overflow-x: auto; }
+  .tq-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .tq-table th, .tq-table td { text-align: left; padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: middle; }
+  .tq-table th { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .tq-table .num { text-align: right; white-space: nowrap; }
+  .tq-table .key { white-space: nowrap; font-weight: var(--cds-font-weight-medium); }
+  .tq-barcell { width: 34%; min-width: 80px; }
+  .tq-bar { height: 10px; border-radius: 2px; }
+  .tq-empty { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: var(--cds-pad-sm) 0; }
+  .tq-pill { display: inline-block; font-size: var(--cds-font-size-caption); padding: 1px var(--cds-pad-sm); border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); }
+  .tq-links { display: grid; gap: var(--cds-gap-xs); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); min-width: 160px; }
+  .tq-card { display: flex; gap: var(--cds-gap-sm); align-items: baseline; }
+  .tq-card a, .tq-card .tq-clave { white-space: nowrap; font-weight: var(--cds-font-weight-medium); color: var(--color-fg); }
+  .tq-links a { color: inherit; text-decoration: none; text-underline-offset: 2px; font-variant-numeric: tabular-nums; }
+  .tq-links a:hover, .tq-links a:focus-visible { text-decoration: underline; }
+  .tq-sinasignar { display: grid; gap: var(--cds-gap-xs); }
+  .tq-details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .tq-details ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; display: grid; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.45; max-width: 75ch; }
+</style>
+
+<div class="tq">
+  <header class="tq-head" id="resumen-equipo">
+    <h1 class="tq-title">Métricas traQer</h1>
+    <p class="tq-cut">Datos de Clockify hasta el <span data-draw="corte">—</span>.</p>
+  </header>
+
+  <section class="tq-tiles" id="indicadores" aria-label="Indicadores principales">
+    <div class="tq-tile" id="tile-promedio">
+      <span class="tq-label">Promedio por persona por semana</span>
+      <span class="tq-big" data-draw="t-prom" data-source="resumen" data-field="promedio_semanal" data-row="0">—</span>
+    </div>
+    <div class="tq-tile" id="tile-promedio-sin-viaje">
+      <span class="tq-label">Promedio sin las semanas del viaje</span>
+      <span class="tq-big" data-draw="t-prom-sp" data-source="resumen" data-field="promedio_sin_pausa" data-row="0">—</span>
+    </div>
+    <div class="tq-tile" id="tile-cliente">
+      <span class="tq-label">Horas con el cliente</span>
+      <span class="tq-big" data-draw="t-cliente" data-source="resumen" data-field="horas_cliente" data-row="0">—</span>
+      <span class="tq-note"><span data-draw="t-cliente-n" data-source="resumen" data-field="reuniones_cliente" data-row="0">—</span> con Urudata</span>
+    </div>
+    <div class="tq-tile" id="tile-total">
+      <span class="tq-label">Horas registradas en total</span>
+      <span class="tq-big" data-draw="t-total" data-source="resumen" data-field="horas_totales" data-row="0">—</span>
+      <span class="tq-note">en <span data-draw="t-semanas" data-source="resumen" data-field="semanas" data-row="0">—</span>, entre los cuatro</span>
+    </div>
+  </section>
+
+  <section class="tq-section" id="dedicacion">
+    <h2 class="tq-h2">Dedicación por semana</h2>
+    <div class="tq-chart" data-draw="semanas" data-source="por_semana" role="img" aria-label="Horas promedio por persona en cada semana"></div>
+  </section>
+
+  <section class="tq-section" id="por-persona">
+      <h2 class="tq-h2">Horas por persona</h2>
+      <div class="tq-tablewrap">
+        <table class="tq-table" data-source="por_persona" data-row-key="persona">
+          <thead><tr><th data-field="persona">Integrante</th><th class="num" data-field="horas">Total</th><th class="num" data-field="promedio_semanal">Promedio semanal</th><th class="num" data-field="promedio_sin_pausa">Promedio sin viaje</th><th>Asignados</th></tr></thead>
+          <tbody data-draw="personas"></tbody>
+        </table>
+      </div>
+      <div class="tq-sinasignar" id="sin-asignar">
+        <span class="tq-label">Sin asignar</span>
+        <div class="tq-links" data-draw="sin-asignar"></div>
+      </div>
+    </section>
+
+  <section class="tq-section" id="top-cards">
+    <h2 class="tq-h2">Cards con más horas en las últimas dos semanas</h2>
+    <div class="tq-tablewrap">
+      <table class="tq-table" data-source="top_cards" data-row-key="clave">
+        <thead><tr><th data-field="clave">Card</th><th data-field="titulo">Título</th><th data-field="estado">Estado</th><th class="num" data-field="horas">Horas</th><th class="tq-barcell"><span class="tq-label">Proporción</span></th></tr></thead>
+        <tbody data-draw="cards"></tbody>
+      </table>
+    </div>
+  </section>
+
+    <section class="tq-section" id="por-tipo">
+      <h2 class="tq-h2">Horas por tipo de tarea</h2>
+      <div class="tq-tablewrap">
+        <table class="tq-table" data-source="por_tipo" data-row-key="tipo">
+          <thead><tr><th data-field="tipo">Tipo</th><th class="num" data-field="horas">Horas</th><th class="num" data-field="pct">Parte</th><th class="tq-barcell"><span class="tq-label">Proporción</span></th></tr></thead>
+          <tbody data-draw="tipos"></tbody>
+        </table>
+      </div>
+    </section>
+
+  <section class="tq-section" id="uso-ia">
+    <h2 class="tq-h2">Uso de IA con traqer-skills</h2>
+    <div class="tq-tiles">
+      <div class="tq-tile" id="ia-corridas">
+        <span class="tq-label">Corridas</span>
+        <span class="tq-big" data-draw="ia-n" data-source="ia_total" data-field="corridas" data-row="0">—</span>
+      </div>
+      <div class="tq-tile" id="ia-ok">
+        <span class="tq-label">Terminaron bien</span>
+        <span class="tq-big" data-draw="ia-ok" data-source="ia_total" data-field="pct_ok" data-row="0">—</span>
+        <span class="tq-note">el resto se salteó, pidió ayuda humana o falló</span>
+      </div>
+      <div class="tq-tile" id="ia-tokens">
+        <span class="tq-label">Tokens</span>
+        <span class="tq-big" data-draw="ia-tok" data-source="ia_total" data-field="tokens" data-row="0">—</span>
+        <span class="tq-note">incluye los leídos de caché</span>
+      </div>
+      <div class="tq-tile" id="ia-costo">
+        <span class="tq-label">Costo equivalente en API</span>
+        <span class="tq-big" data-draw="ia-usd" data-source="ia_total" data-field="costo_usd" data-row="0">—</span>
+        <span class="tq-note">se paga con el plan de cada uno, no por uso</span>
+      </div>
+    </div>
+    <div class="tq-tablewrap">
+      <table class="tq-table" data-source="ia_por_accion" data-row-key="accion">
+        <thead><tr><th data-field="accion">Comando</th><th class="num" data-field="corridas">Corridas</th><th class="num" data-field="pct_ok">Terminaron bien</th><th class="num" data-field="minutos">Minutos</th><th class="num" data-field="tokens">Tokens</th><th class="num" data-field="costo_usd">Costo USD</th></tr></thead>
+        <tbody data-draw="ia-tabla"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="tq-details" id="como-se-calcula">
+    <summary>Cómo se calcula cada número</summary>
+    <ul>
+      <li>Las semanas van de lunes a domingo, en hora de Montevideo. Se cuentan desde la semana de la primera reunión de seguimiento con Gastón (14/10) hasta la semana de la fecha de corte, incluidas las semanas sin horas. Lo registrado antes no cuenta.</li>
+      <li>El promedio por persona divide las horas entre los cuatro integrantes, aunque alguno no haya cargado nada esa semana. El promedio sin las semanas del viaje saca esas semanas y sus horas de la cuenta. Los dos promedios cuentan solo semanas cerradas: la semana en curso entra recién cuando la fecha de corte es domingo.</li>
+      <li>Las horas con el cliente son los registros con la tarea Cliente en Clockify. Si van tres a una reunión de una hora, cuentan tres horas.</li>
+      <li>La card sale de la clave en la descripción del registro: TES-12 en Jira y AB#123 cuando pasemos a Azure DevOps.</li>
+      <li>Las ceremonias que no se cargan en Clockify se suman solas: 1 hora de Planning y 1 hora de reunión con Gastón por integrante, todas las semanas desde el inicio, salvo las semanas sin ceremonias (el viaje de 3 integrantes del 4 al 15/11). Están en <code>dashboard/datos/ceremonias.json</code> y <code>dashboard/datos/pausas.json</code>.</li>
+    </ul>
+  </details>
+</div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="datos.js"></script>
+<script src="dash.js"></script>
+<script>
+  dash.calc('horas', {
+    inputs: ['clockify', 'ceremonias', 'pausas', 'corte'],
+    title: 'Horas con ceremonias fijas',
+    description: 'Los registros de Clockify desde la semana de inicio más las ceremonias que no se cargan: cada semana, cada integrante suma las horas de cada ceremonia fija, salvo en las semanas sin ceremonias (como el viaje).',
+    fn: (clockify, ceremonias, pausas, corte) => {
+      const c = corte[0];
+      if (!c) return clockify;
+      const personas = [...new Set(clockify.map((h) => h.persona))];
+      const sinCeremonias = new Set(pausas.map((p) => p.semana));
+      const fijas = [];
+      for (let t = Date.parse(c.inicio); t <= Date.parse(c.semana_corte); t += 7 * 864e5) {
+        const semana = new Date(t).toISOString().slice(0, 10);
+        if (sinCeremonias.has(semana)) continue;
+        for (const persona of personas) {
+          for (const cer of ceremonias) {
+            fijas.push({ id: semana + '-' + persona + '-' + cer.nombre, fecha: semana, semana, persona, horas: Number(cer.horas_semana), tipo: cer.tipo, tarea: cer.tarea, cards: '', descripcion: cer.nombre, origen: 'Fija' });
+          }
+        }
+      }
+      const desdeInicio = clockify.filter((h) => h.semana >= c.inicio && h.semana <= c.semana_corte);
+      return desdeInicio.map((h) => ({ ...h, origen: 'Clockify' })).concat(fijas);
+    },
+  });
+
+  dash.calc('resumen', {
+    inputs: ['horas', 'pausas', 'corte'],
+    title: 'Resumen de horas',
+    description: 'Promedio por persona por semana (con y sin las semanas del viaje), última semana, total y horas con el cliente.',
+    fn: (horas, pausas, corte) => {
+      const c = corte[0];
+      if (!c) return [];
+      const r1 = (x) => Math.round(x * 10) / 10;
+      const DAY = 864e5;
+      // Los promedios usan solo semanas cerradas: la del corte cuenta recién cuando el corte es domingo
+      const domingo = new Date(Date.parse(c.fecha_corte)).getUTCDay() === 0;
+      const ultimaCerrada = domingo ? c.semana_corte : new Date(Date.parse(c.semana_corte) - 7 * DAY).toISOString().slice(0, 10);
+      const semanas = Math.max(0, Math.round((Date.parse(ultimaCerrada) - Date.parse(c.inicio)) / (7 * DAY)) + 1);
+      const personas = new Set(horas.map((h) => h.persona)).size || 1;
+      const suma = (rows) => rows.reduce((s, h) => s + Number(h.horas), 0);
+      const desde = new Date(Date.parse(c.fecha_corte) - 13 * DAY).toISOString().slice(0, 10);
+      const recientes = horas.filter((h) => h.fecha >= desde && h.fecha <= c.fecha_corte);
+      const cliente = horas.filter((h) => h.tarea === 'Cliente');
+      const cerradas = horas.filter((h) => h.semana <= ultimaCerrada);
+      const enPausa = new Set(pausas.map((p) => p.semana).filter((w) => w >= c.inicio && w <= ultimaCerrada));
+      const semanasSinPausa = semanas - enPausa.size;
+      return [{
+        semanas,
+        semanas_sin_pausa: semanasSinPausa,
+        promedio_sin_pausa: r1(suma(cerradas.filter((h) => !enPausa.has(h.semana))) / personas / Math.max(1, semanasSinPausa)),
+        personas,
+        horas_totales: r1(suma(horas)),
+        promedio_semanal: r1(suma(cerradas) / personas / Math.max(1, semanas)),
+        ultima_cerrada: ultimaCerrada,
+        ultima_semana: r1(suma(horas.filter((h) => h.semana === c.semana_corte)) / personas),
+        horas_cliente: r1(suma(cliente)),
+        reuniones_cliente: new Set(cliente.map((h) => h.fecha)).size,
+        horas_sin_card_2sem: r1(suma(recientes.filter((h) => h.origen === 'Clockify' && !h.cards))),
+        horas_fijas: r1(suma(horas.filter((h) => h.origen === 'Fija'))),
+        inicio: c.inicio,
+        semana_corte: c.semana_corte,
+        fecha_corte: c.fecha_corte,
+        desde_2sem: desde,
+      }];
+    },
+  });
+
+  dash.calc('por_semana', {
+    inputs: ['horas', 'pausas', 'corte'],
+    title: 'Horas por semana',
+    description: 'Horas de cada semana, en total y divididas entre los integrantes, con la marca de las semanas sin ceremonias.',
+    fn: (horas, pausas, corte) => {
+      const c = corte[0];
+      if (!c) return [];
+      const personas = new Set(horas.map((h) => h.persona)).size || 1;
+      const out = [];
+      for (let t = Date.parse(c.inicio); t <= Date.parse(c.semana_corte); t += 7 * 864e5) {
+        const semana = new Date(t).toISOString().slice(0, 10);
+        const total = horas.filter((h) => h.semana === semana).reduce((s, h) => s + Number(h.horas), 0);
+        const pausa = pausas.find((p) => p.semana === semana);
+        out.push({ semana, horas: Math.round(total * 100) / 100, promedio_persona: Math.round(total / personas * 10) / 10, etiqueta: pausa ? pausa.etiqueta : '', motivo: pausa ? pausa.motivo : '' });
+      }
+      return out;
+    },
+  });
+
+  dash.calc('por_persona', {
+    inputs: ['horas', 'pausas', 'corte'],
+    title: 'Horas por persona',
+    description: 'Total de cada integrante, su promedio semanal con y sin las semanas del viaje, y sus horas de la última semana.',
+    fn: (horas, pausas, corte) => {
+      const c = corte[0];
+      if (!c) return [];
+      const DAY = 864e5;
+      // Igual que en el resumen: los promedios usan solo semanas cerradas (lunes a domingo)
+      const domingo = new Date(Date.parse(c.fecha_corte)).getUTCDay() === 0;
+      const ultimaCerrada = domingo ? c.semana_corte : new Date(Date.parse(c.semana_corte) - 7 * DAY).toISOString().slice(0, 10);
+      const semanas = Math.max(1, Math.round((Date.parse(ultimaCerrada) - Date.parse(c.inicio)) / (7 * DAY)) + 1);
+      const enPausa = new Set(pausas.map((p) => p.semana).filter((w) => w >= c.inicio && w <= ultimaCerrada));
+      const semanasSinPausa = Math.max(1, semanas - enPausa.size);
+      const r1 = (x) => Math.round(x * 10) / 10;
+      const nombres = [...new Set(horas.map((h) => h.persona))];
+      return nombres.map((persona) => {
+        const mias = horas.filter((h) => h.persona === persona);
+        const total = mias.reduce((s, h) => s + Number(h.horas), 0);
+        const cerradas = mias.filter((h) => h.semana <= ultimaCerrada).reduce((s, h) => s + Number(h.horas), 0);
+        const sinPausa = mias.filter((h) => h.semana <= ultimaCerrada && !enPausa.has(h.semana)).reduce((s, h) => s + Number(h.horas), 0);
+        return { persona, horas: r1(total), promedio_semanal: r1(cerradas / semanas), promedio_sin_pausa: r1(sinPausa / semanasSinPausa) };
+      }).sort((a, b) => b.horas - a.horas);
+    },
+  });
+
+  dash.calc('cards_asignadas', {
+    inputs: ['cards'],
+    title: 'Cards asignadas a cada persona',
+    description: 'Cards de Jira en To Do, In Progress o In Review, según a quién están asignadas.',
+    fn: (cards) => {
+      const orden = ['In Review', 'In Progress', 'To Do'];
+      return cards
+        .filter((x) => x.asignado && orden.includes(x.estado))
+        .map((x) => ({ persona: x.asignado, clave: x.clave, titulo: x.titulo, estado: x.estado, url: x.url }))
+        .sort((a, b) => a.persona.localeCompare(b.persona) || orden.indexOf(a.estado) - orden.indexOf(b.estado)
+          || Number(a.clave.split('-')[1]) - Number(b.clave.split('-')[1]));
+    },
+  });
+
+  dash.calc('cards_sin_asignar', {
+    inputs: ['cards'],
+    title: 'Cards sin asignar',
+    description: 'Cards de Jira en To Do, In Progress o In Review que no tienen a nadie asignado.',
+    fn: (cards) => {
+      const orden = ['In Review', 'In Progress', 'To Do'];
+      return cards
+        .filter((x) => !x.asignado && orden.includes(x.estado))
+        .map((x) => ({ clave: x.clave, titulo: x.titulo, estado: x.estado, url: x.url }))
+        .sort((a, b) => orden.indexOf(a.estado) - orden.indexOf(b.estado) || Number(a.clave.split('-')[1]) - Number(b.clave.split('-')[1]));
+    },
+  });
+
+  dash.calc('por_tipo', {
+    inputs: ['horas'],
+    title: 'Horas por tipo de tarea',
+    description: 'Horas agrupadas por el proyecto de Clockify.',
+    fn: (horas) => {
+      const total = horas.reduce((s, h) => s + Number(h.horas), 0) || 1;
+      const grupos = new Map();
+      for (const h of horas) grupos.set(h.tipo, (grupos.get(h.tipo) || 0) + Number(h.horas));
+      return [...grupos].map(([tipo, hs]) => ({ tipo, horas: Math.round(hs * 10) / 10, pct: Math.round(hs / total * 100) }))
+        .sort((a, b) => b.horas - a.horas);
+    },
+  });
+
+  dash.calc('top_cards', {
+    inputs: ['horas', 'cards', 'corte'],
+    title: 'Cards con más horas, últimas dos semanas',
+    description: 'Las 8 cards con más horas en los 14 días hasta la fecha de corte. Un registro con varias cards reparte sus horas en partes iguales.',
+    fn: (horas, cards, corte) => {
+      const c = corte[0];
+      if (!c) return [];
+      const desde = new Date(Date.parse(c.fecha_corte) - 13 * 864e5).toISOString().slice(0, 10);
+      const porCard = new Map();
+      for (const h of horas) {
+        if (h.fecha < desde || h.fecha > c.fecha_corte || !h.cards) continue;
+        const claves = h.cards.split(',').map((k) => k.trim()).filter(Boolean);
+        for (const k of claves) porCard.set(k, (porCard.get(k) || 0) + Number(h.horas) / claves.length);
+      }
+      const info = new Map(cards.map((x) => [x.clave, x]));
+      return [...porCard].map(([clave, hs]) => ({
+        clave,
+        titulo: info.get(clave)?.titulo || '',
+        estado: info.get(clave)?.estado || '',
+        horas: Math.round(hs * 100) / 100,
+      })).sort((a, b) => b.horas - a.horas).slice(0, 8);
+    },
+  });
+
+  dash.calc('ia_por_accion', {
+    inputs: ['ia'],
+    title: 'Uso de IA por comando',
+    description: 'Corridas de traqer-skills agrupadas por comando.',
+    fn: (ia) => {
+      const grupos = new Map();
+      for (const r of ia) {
+        const g = grupos.get(r.accion) || { accion: r.accion, corridas: 0, ok: 0, minutos: 0, tokens: 0, costo_usd: 0 };
+        g.corridas += 1;
+        g.ok += r.resultado === 'ok' ? 1 : 0;
+        g.minutos += Number(r.minutos);
+        g.tokens += Number(r.tokens);
+        g.costo_usd += Number(r.costo_usd);
+        grupos.set(r.accion, g);
+      }
+      return [...grupos.values()].map((g) => ({
+        accion: g.accion,
+        corridas: g.corridas,
+        pct_ok: Math.round(g.ok / g.corridas * 100),
+        minutos: Math.round(g.minutos),
+        tokens: g.tokens,
+        costo_usd: Math.round(g.costo_usd * 100) / 100,
+      })).sort((a, b) => b.corridas - a.corridas);
+    },
+  });
+
+  dash.calc('ia_total', {
+    inputs: ['ia'],
+    title: 'Uso de IA en total',
+    description: 'Corridas, porcentaje que terminó bien, tokens y costo de todo el registro.',
+    fn: (ia) => {
+      if (!ia.length) return [];
+      const ok = ia.filter((r) => r.resultado === 'ok').length;
+      return [{
+        corridas: ia.length,
+        pct_ok: Math.round(ok / ia.length * 100),
+        tokens: ia.reduce((s, r) => s + Number(r.tokens), 0),
+        costo_usd: Math.round(ia.reduce((s, r) => s + Number(r.costo_usd), 0) * 100) / 100,
+        repos: [...new Set(ia.map((r) => r.repo))].join(', '),
+      }];
+    },
+  });
+</script>
+
+<script>
+  const loc = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['US$ ', ''] });
+  const fH = (x) => loc.format(',.1~f')(x) + ' h';
+  const fN = loc.format(',d');
+  const fUsd = loc.format('$,.2f');
+  const fBig = (x) => (x >= 1e6 ? loc.format(',.1~f')(x / 1e6) + ' M' : fN(x));
+  const fDia = (s) => d3.utcFormat('%d/%m')(d3.utcParse('%Y-%m-%d')(s));
+  const fFecha = (s) => d3.utcFormat('%d/%m/%Y')(d3.utcParse('%Y-%m-%d')(s));
+
+  function fila(id) {
+    const d = dash.data(id);
+    return { status: d.status, row: d.status === 'ok' && Array.isArray(d.data) ? d.data[0] : null, rows: d.status === 'ok' && Array.isArray(d.data) ? d.data : [] };
+  }
+
+  function texto(el, id, fmt, field) {
+    const { status, row } = fila(id);
+    el.classList.toggle('dash-skeleton', status === 'loading');
+    el.textContent = row && row[field] != null ? fmt(row[field]) : (status === 'error' ? 'Sin datos' : '—');
+  }
+
+  dash.draw('lede-prom', (el) => texto(el, 'resumen', fH, 'promedio_semanal'));
+  dash.draw('lede-ultima', (el) => texto(el, 'resumen', fH, 'ultima_semana'));
+  dash.draw('lede-inicio', (el) => texto(el, 'resumen', fFecha, 'inicio'));
+  dash.draw('corte', (el) => texto(el, 'resumen', fFecha, 'fecha_corte'));
+  dash.draw('desde2', (el) => texto(el, 'resumen', fFecha, 'desde_2sem'));
+  dash.draw('sincard', (el) => texto(el, 'resumen', fH, 'horas_sin_card_2sem'));
+
+  dash.draw('t-prom', (el) => texto(el, 'resumen', fH, 'promedio_semanal'));
+  dash.draw('t-prom-sp', (el) => texto(el, 'resumen', fH, 'promedio_sin_pausa'));
+  dash.draw('t-cliente', (el) => texto(el, 'resumen', fH, 'horas_cliente'));
+  dash.draw('t-cliente-n', (el) => texto(el, 'resumen', (n) => n + (n === 1 ? ' reunión' : ' reuniones'), 'reuniones_cliente'));
+  dash.draw('t-total', (el) => texto(el, 'resumen', fH, 'horas_totales'));
+  dash.draw('t-semanas', (el) => texto(el, 'resumen', (n) => n + ' semanas', 'semanas'));
+
+  dash.draw('semanas', (el) => {
+    const { status, rows } = fila('por_semana');
+    el.classList.toggle('dash-skeleton', status === 'loading');
+    if (status !== 'ok') {
+      el.textContent = status === 'error' ? 'No se pudieron cargar las horas.' : '';
+      return;
+    }
+    el.replaceChildren();
+    const W = el.clientWidth || 600, H = 240;
+    const m = { top: 16, right: 12, bottom: 28, left: 36 };
+    const x = d3.scaleBand().domain(rows.map((r) => r.semana)).range([m.left, W - m.right]).padding(0.25);
+    const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.promedio_persona) || 1]).nice().range([H - m.bottom, m.top]);
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+      .attr('role', 'img').attr('aria-label', 'Horas promedio por persona en cada semana');
+    svg.append('g').attr('transform', `translate(${m.left},0)`)
+      .call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.left - m.right)).tickFormat((v) => v + ' h'))
+      .call((g) => g.select('.domain').remove());
+    const cada = Math.max(1, Math.ceil(rows.length / Math.floor((W - m.left) / 48)));
+    svg.append('g').attr('transform', `translate(0,${H - m.bottom})`)
+      .call(d3.axisBottom(x).tickSizeOuter(0).tickFormat((s, i) => (i % cada ? '' : fDia(s))));
+    const tip = d3.select(el).append('div').attr('class', 'tq-tip').attr('hidden', '');
+    const pausas = rows.filter((r) => r.etiqueta);
+    const paso = x.step();
+    svg.append('g').selectAll('rect').data(pausas).join('rect')
+      .attr('x', (r) => x(r.semana) - (paso - x.bandwidth()) / 2).attr('width', paso)
+      .attr('y', m.top).attr('height', H - m.bottom - m.top)
+      .style('fill', 'var(--cds-chart-muted)').style('opacity', 0.25);
+    svg.append('g').selectAll('text').data(pausas).join('text')
+      .attr('class', 'tq-axis-label').attr('text-anchor', 'middle')
+      .attr('x', (r) => x(r.semana) + x.bandwidth() / 2).attr('y', (r) => Math.min(y(r.promedio_persona), H - m.bottom) - 6)
+      .text((r) => r.etiqueta);
+    svg.append('g').selectAll('rect').data(rows).join('rect')
+      .attr('x', (r) => x(r.semana)).attr('width', x.bandwidth())
+      .attr('y', (r) => y(r.promedio_persona)).attr('height', (r) => y(0) - y(r.promedio_persona))
+      .attr('rx', 2)
+      .style('fill', dash.colors[0])
+      .on('pointerenter pointermove', (ev, r) => {
+        tip.attr('hidden', null).html('');
+        tip.append('div').append('b').text('Semana del ' + fDia(r.semana));
+        tip.append('div').text(fH(r.promedio_persona) + ' por persona');
+        tip.append('div').text(fH(r.horas) + ' entre todos');
+        if (r.motivo) tip.append('div').text(r.motivo);
+        const [px, py] = d3.pointer(ev, el);
+        const tw = tip.node().offsetWidth;
+        tip.style('left', Math.min(Math.max(0, px + 12), el.clientWidth - tw) + 'px').style('top', Math.max(0, py - 56) + 'px');
+      })
+      .on('pointerleave', () => tip.attr('hidden', ''));
+  });
+
+  function filas(el, id, cols, mensaje) {
+    const { status, rows } = fila(id);
+    el.replaceChildren();
+    if (status !== 'ok' || !rows.length) {
+      const tr = el.insertRow();
+      const td = tr.insertCell();
+      td.colSpan = cols;
+      td.className = 'tq-empty';
+      td.textContent = status === 'loading' ? 'Cargando…' : status === 'error' ? 'No se pudieron cargar los datos.' : mensaje;
+      return [];
+    }
+    return rows;
+  }
+
+  function barra(td, valor, max) {
+    td.className = 'tq-barcell';
+    const b = document.createElement('div');
+    b.className = 'tq-bar';
+    b.style.width = Math.max(2, valor / max * 100) + '%';
+    b.style.background = dash.colors[0];
+    td.append(b);
+  }
+
+  function celda(tr, valor, cls) {
+    const td = tr.insertCell();
+    td.textContent = valor;
+    if (cls) td.className = cls;
+    return td;
+  }
+
+  // ID con link a la card y el título al lado
+  function linkCard(x, fuente) {
+    const item = document.createElement('div');
+    item.className = 'tq-card';
+    item.title = x.estado;
+    const a = document.createElement(x.url.startsWith('https://') ? 'a' : 'span');
+    if (a.tagName === 'A') {
+      a.href = x.url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    } else {
+      a.className = 'tq-clave';
+    }
+    a.textContent = x.clave;
+    a.dataset.source = fuente;
+    a.dataset.field = 'clave';
+    a.dataset.where = 'clave=' + encodeURIComponent(x.clave);
+    const t = document.createElement('span');
+    t.textContent = x.titulo;
+    item.append(a, t);
+    return item;
+  }
+
+  dash.draw('personas', (el) => {
+    const asignadas = fila('cards_asignadas');
+    for (const r of filas(el, 'por_persona', 5, 'No hay horas cargadas.')) {
+      const tr = el.insertRow();
+      celda(tr, r.persona, 'key');
+      celda(tr, fH(r.horas), 'num');
+      celda(tr, fH(r.promedio_semanal), 'num');
+      celda(tr, fH(r.promedio_sin_pausa), 'num');
+      const td = tr.insertCell();
+      const box = document.createElement('div');
+      box.className = 'tq-links';
+      const mias = asignadas.rows.filter((x) => x.persona === r.persona);
+      if (!mias.length) box.textContent = asignadas.status === 'loading' ? 'Cargando…' : 'Sin cards';
+      for (const x of mias) box.append(linkCard(x, 'cards_asignadas'));
+      td.append(box);
+    }
+  });
+
+  dash.draw('sin-asignar', (el) => {
+    const { status, rows } = fila('cards_sin_asignar');
+    el.replaceChildren(...rows.map((x) => linkCard(x, 'cards_sin_asignar')));
+    if (!rows.length) el.textContent = status === 'error' ? 'No se pudieron cargar las cards.' : 'Ninguna';
+  });
+
+  dash.draw('tipos', (el) => {
+    const rows = filas(el, 'por_tipo', 4, 'No hay horas cargadas.');
+    const max = d3.max(rows, (r) => r.horas) || 1;
+    for (const r of rows) {
+      const tr = el.insertRow();
+      celda(tr, r.tipo, 'key');
+      celda(tr, fH(r.horas), 'num');
+      celda(tr, r.pct + ' %', 'num');
+      barra(tr.insertCell(), r.horas, max);
+    }
+  });
+
+  dash.draw('cards', (el) => {
+    const rows = filas(el, 'top_cards', 5, 'No hay horas con card en las últimas dos semanas.');
+    const max = d3.max(rows, (r) => r.horas) || 1;
+    for (const r of rows) {
+      const tr = el.insertRow();
+      celda(tr, r.clave, 'key');
+      celda(tr, r.titulo || '—');
+      const st = celda(tr, '');
+      if (r.estado) {
+        const p = document.createElement('span');
+        p.className = 'tq-pill';
+        p.textContent = r.estado;
+        st.append(p);
+      }
+      celda(tr, fH(r.horas), 'num');
+      barra(tr.insertCell(), r.horas, max);
+    }
+  });
+
+  dash.draw('ia-repos', (el) => texto(el, 'ia_total', (s) => s, 'repos'));
+  dash.draw('ia-n', (el) => texto(el, 'ia_total', fN, 'corridas'));
+  dash.draw('ia-ok', (el) => texto(el, 'ia_total', (n) => n + ' %', 'pct_ok'));
+  dash.draw('ia-tok', (el) => texto(el, 'ia_total', fBig, 'tokens'));
+  dash.draw('ia-usd', (el) => texto(el, 'ia_total', fUsd, 'costo_usd'));
+
+  dash.draw('ia-tabla', (el) => {
+    for (const r of filas(el, 'ia_por_accion', 6, 'Todavía no hay corridas registradas.')) {
+      const tr = el.insertRow();
+      celda(tr, r.accion, 'key');
+      celda(tr, fN(r.corridas), 'num');
+      celda(tr, r.pct_ok + ' %', 'num');
+      celda(tr, fN(r.minutos), 'num');
+      celda(tr, fBig(r.tokens), 'num');
+      celda(tr, fUsd(r.costo_usd), 'num');
+    }
+  });
+</script>
+</body>
+</html>

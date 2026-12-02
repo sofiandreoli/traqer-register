@@ -1,0 +1,42 @@
+name: Actualizar dashboard
+
+# Corre dashboard/actualizar.py y sube a main los datos nuevos.
+# A mano: pestaña Actions > Actualizar dashboard > Run workflow. Sola: todos los días a las 6 de Montevideo.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Bajar Clockify, Jira y el registro de IA
+        env:
+          CLOCKIFY_API_KEY: ${{ secrets.CLOCKIFY_API_KEY }}
+          JIRA_EMAIL: ${{ secrets.JIRA_EMAIL }}
+          JIRA_API_TOKEN: ${{ secrets.JIRA_API_TOKEN }}
+        run: python3 -I dashboard/actualizar.py
+
+      - name: Subir los datos si cambiaron
+        run: |
+          git add dashboard/datos dashboard/datos.js
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Dashboard: datos al $(TZ=America/Montevideo date +%Y-%m-%d)"
+          # El plugin también empuja a main: traer lo suyo antes de subir
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main

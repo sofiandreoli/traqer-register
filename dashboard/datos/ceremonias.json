@@ -1,0 +1,4 @@
+[
+ {"nombre": "Planning", "horas_semana": 1, "tipo": "Scrum", "tarea": "Planning"},
+ {"nombre": "Reunión con Gastón", "horas_semana": 1, "tipo": "Tutor", "tarea": "Gastón"}
+]
