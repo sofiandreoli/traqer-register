@@ -958,5 +958,41 @@
   "etiquetas": "",
   "cards": "TES-43",
   "descripcion": "TES-43"
+ },
+ {
+  "id": "6b104006e58d1e06b99bd04a",
+  "fecha": "2026-12-01",
+  "semana": "2026-11-30",
+  "persona": "Sofía",
+  "horas": 1.0,
+  "tipo": "Desarrollo",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-37",
+  "descripcion": "TES-37"
+ },
+ {
+  "id": "6b106f714cd6fe0c87e226e4",
+  "fecha": "2026-12-02",
+  "semana": "2026-11-30",
+  "persona": "Sofía",
+  "horas": 2.0,
+  "tipo": "Desarrollo",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-37",
+  "descripcion": "TES-37"
+ },
+ {
+  "id": "6b106f656fc472310e6f782a",
+  "fecha": "2026-12-02",
+  "semana": "2026-11-30",
+  "persona": "Sofía",
+  "horas": 2.0,
+  "tipo": "Desarrollo",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-37",
+  "descripcion": "TES-37"
  }
 ]
