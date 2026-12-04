@@ -26,7 +26,7 @@
  {
   "clave": "TES-4",
   "titulo": "Síntesis y definición del producto",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-4"
@@ -218,7 +218,7 @@
  {
   "clave": "TES-35",
   "titulo": "Propuesta y validación con Urudata",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-35"
@@ -234,7 +234,7 @@
  {
   "clave": "TES-37",
   "titulo": "Hacer el prototipo",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-37"
@@ -242,7 +242,7 @@
  {
   "clave": "TES-38",
   "titulo": "Armar la propuesta",
-  "estado": "In Progress",
+  "estado": "In Review",
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-38"
@@ -354,7 +354,7 @@
  {
   "clave": "TES-52",
   "titulo": "Primera revisión",
-  "estado": "Backlog",
+  "estado": "In Progress",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-52"
@@ -362,7 +362,7 @@
  {
   "clave": "TES-53",
   "titulo": "Organizar qué vamos a mostrar en la primera revisión",
-  "estado": "To Do",
+  "estado": "In Review",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-53"
@@ -370,7 +370,7 @@
  {
   "clave": "TES-54",
   "titulo": "Juntar y organizar las métricas para la primera revisión",
-  "estado": "To Do",
+  "estado": "In Progress",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-54"
@@ -378,7 +378,7 @@
  {
   "clave": "TES-55",
   "titulo": "Hacer la presentación de la primera revisión",
-  "estado": "To Do",
+  "estado": "In Progress",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-55"
