@@ -242,7 +242,7 @@
  {
   "clave": "TES-38",
   "titulo": "Armar la propuesta",
-  "estado": "In Review",
+  "estado": "Done",
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-38"
@@ -250,7 +250,7 @@
  {
   "clave": "TES-39",
   "titulo": "Presentar la propuesta a Urudata",
-  "estado": "Backlog",
+  "estado": "Selected for development",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-39"
@@ -258,7 +258,7 @@
  {
   "clave": "TES-40",
   "titulo": "Aplicar el feedback de Urudata",
-  "estado": "Backlog",
+  "estado": "To Do",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-40"
@@ -386,7 +386,7 @@
  {
   "clave": "TES-56",
   "titulo": "Hacer el guion de la primera revisión",
-  "estado": "To Do",
+  "estado": "In Progress",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-56"

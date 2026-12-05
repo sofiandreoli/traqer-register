@@ -792,16 +792,16 @@
   "descripcion": "TES-23, TES-33, TES-34, TES-36"
  },
  {
-  "id": "6b0ccfb25f5caa51e668610f",
+  "id": "6b13332e9f3986f1b23b7215",
   "fecha": "2026-11-25",
   "semana": "2026-11-23",
   "persona": "Agustín",
-  "horas": 4.0,
-  "tipo": "Documentacion",
-  "tarea": "Sin tarea",
+  "horas": 1.0,
+  "tipo": "Scrum",
+  "tarea": "Planning",
   "etiquetas": "",
-  "cards": "TES-42",
-  "descripcion": "TES-42"
+  "cards": "",
+  "descripcion": "Planning (1ra revision)"
  },
  {
   "id": "6b08b89ed2588a32eef53a40",
@@ -828,16 +828,16 @@
   "descripcion": "Planning (1era revision)"
  },
  {
-  "id": "6b0ccfbe5f5caa51e668668e",
+  "id": "6b133376177433d4cd34cc54",
   "fecha": "2026-11-26",
   "semana": "2026-11-23",
   "persona": "Agustín",
-  "horas": 3.0,
+  "horas": 4.0,
   "tipo": "Documentacion",
   "tarea": "Sin tarea",
   "etiquetas": "",
-  "cards": "TES-42",
-  "descripcion": "TES-42"
+  "cards": "",
+  "descripcion": "Tes-42"
  },
  {
   "id": "6b08b72365e37db5015696ef",
@@ -862,6 +862,18 @@
   "etiquetas": "",
   "cards": "TES-45",
   "descripcion": "TES-45"
+ },
+ {
+  "id": "6b133383058cd648cd7dcfc8",
+  "fecha": "2026-11-27",
+  "semana": "2026-11-23",
+  "persona": "Agustín",
+  "horas": 3.0,
+  "tipo": "Documentacion",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-42",
+  "descripcion": "TES-42"
  },
  {
   "id": "6b0caa35f904592a2261dab9",
@@ -892,7 +904,7 @@
   "fecha": "2026-11-29",
   "semana": "2026-11-23",
   "persona": "Facundo",
-  "horas": 6.0,
+  "horas": 5.0,
   "tipo": "Documentacion",
   "tarea": "RoadMap",
   "etiquetas": "",
@@ -964,12 +976,36 @@
   "fecha": "2026-11-30",
   "semana": "2026-11-30",
   "persona": "Facundo",
-  "horas": 7.0,
+  "horas": 3.0,
   "tipo": "Documentacion",
   "tarea": "Sin tarea",
   "etiquetas": "",
   "cards": "TES-43",
   "descripcion": "TES-43"
+ },
+ {
+  "id": "6b133ffa5218e0c319e0609b",
+  "fecha": "2026-11-30",
+  "semana": "2026-11-30",
+  "persona": "Facundo",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-53",
+  "descripcion": "TES-53"
+ },
+ {
+  "id": "6b1334219f3986f1b23e2f76",
+  "fecha": "2026-11-30",
+  "semana": "2026-11-30",
+  "persona": "Nicolás",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-53",
+  "descripcion": "TES-53"
  },
  {
   "id": "6b12172a04568679466bd073",
@@ -984,16 +1020,28 @@
   "descripcion": "TES-53"
  },
  {
-  "id": "6b12b86e0546066f643ffd55",
+  "id": "6b1333e62f4a3f31d3e080fa",
   "fecha": "2026-12-01",
   "semana": "2026-11-30",
   "persona": "Agustín",
-  "horas": 2.25,
-  "tipo": "Desarrollo",
+  "horas": 4.0,
+  "tipo": "Documentacion",
   "tarea": "Sin tarea",
   "etiquetas": "",
-  "cards": "TES-37",
-  "descripcion": "TES-37"
+  "cards": "TES-38",
+  "descripcion": "TES-38"
+ },
+ {
+  "id": "6b1335d3c86a42cbe5c252f4",
+  "fecha": "2026-12-01",
+  "semana": "2026-11-30",
+  "persona": "Facundo",
+  "horas": 2.0,
+  "tipo": "Documentacion",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-38",
+  "descripcion": "TES-38"
  },
  {
   "id": "6b104006e58d1e06b99bd04a",
@@ -1008,28 +1056,40 @@
   "descripcion": "TES-37"
  },
  {
-  "id": "6b12b87f95b7713f8583c491",
+  "id": "6b1333fd6b095007c03df434",
   "fecha": "2026-12-02",
   "semana": "2026-11-30",
   "persona": "Agustín",
-  "horas": 2.0,
-  "tipo": "Desarrollo",
+  "horas": 4.0,
+  "tipo": "Documentacion",
   "tarea": "Sin tarea",
   "etiquetas": "",
-  "cards": "TES-37",
-  "descripcion": "TES-37"
+  "cards": "TES-38",
+  "descripcion": "TES-38"
  },
  {
-  "id": "6b12b846da97cfb3c9559011",
+  "id": "6b1335d36187524e5bd607cd",
   "fecha": "2026-12-02",
   "semana": "2026-11-30",
-  "persona": "Agustín",
+  "persona": "Facundo",
   "horas": 2.0,
-  "tipo": "Desarrollo",
+  "tipo": "Documentacion",
   "tarea": "Sin tarea",
   "etiquetas": "",
-  "cards": "TES-37",
-  "descripcion": "TES-37"
+  "cards": "TES-38",
+  "descripcion": "TES-38"
+ },
+ {
+  "id": "6b13374f177433d4cd431d3e",
+  "fecha": "2026-12-02",
+  "semana": "2026-11-30",
+  "persona": "Nicolás",
+  "horas": 2.5,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "",
+  "cards": "TES-55",
+  "descripcion": "TES-55"
  },
  {
   "id": "6b106f714cd6fe0c87e226e4",
@@ -1056,7 +1116,7 @@
   "descripcion": "TES-37"
  },
  {
-  "id": "6b12b8b695b7713f8584554c",
+  "id": "6b133ff96187524e5bea14a4",
   "fecha": "2026-12-03",
   "semana": "2026-11-30",
   "persona": "Agustín",
@@ -1072,7 +1132,7 @@
   "fecha": "2026-12-03",
   "semana": "2026-11-30",
   "persona": "Agustín",
-  "horas": 1.0,
+  "horas": 1.5,
   "tipo": "Reunion",
   "tarea": "Equipo",
   "etiquetas": "",
@@ -1090,6 +1150,90 @@
   "etiquetas": "",
   "cards": "TES-37",
   "descripcion": "TES-37"
+ },
+ {
+  "id": "6b134255c86a42cbe5d9910f",
+  "fecha": "2026-12-03",
+  "semana": "2026-11-30",
+  "persona": "Facundo",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-53",
+  "descripcion": "TES-53"
+ },
+ {
+  "id": "6b133ffcc86a42cbe5d5f18e",
+  "fecha": "2026-12-03",
+  "semana": "2026-11-30",
+  "persona": "Facundo",
+  "horas": 1.5,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-38",
+  "descripcion": "TES-38"
+ },
+ {
+  "id": "6b133ffb6187524e5bea174d",
+  "fecha": "2026-12-03",
+  "semana": "2026-11-30",
+  "persona": "Facundo",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-37",
+  "descripcion": "TES-37"
+ },
+ {
+  "id": "6b1334232f4a3f31d3e17f3a",
+  "fecha": "2026-12-03",
+  "semana": "2026-11-30",
+  "persona": "Nicolás",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-53",
+  "descripcion": "TES-53"
+ },
+ {
+  "id": "6b133422058cd648cd7feada",
+  "fecha": "2026-12-03",
+  "semana": "2026-11-30",
+  "persona": "Nicolás",
+  "horas": 1.5,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-38",
+  "descripcion": "TES-38"
+ },
+ {
+  "id": "6b1334226340564a64b99ae9",
+  "fecha": "2026-12-03",
+  "semana": "2026-11-30",
+  "persona": "Nicolás",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-37",
+  "descripcion": "TES-37"
+ },
+ {
+  "id": "6b133524058cd648cd832e1d",
+  "fecha": "2026-12-03",
+  "semana": "2026-11-30",
+  "persona": "Nicolás",
+  "horas": 1.0,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "TES-41",
+  "descripcion": "TES-41"
  },
  {
   "id": "6b12180d04568679466cc8ce",
