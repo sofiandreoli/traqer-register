@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -52,10 +53,15 @@ def api_key():
 
 def get(path, key):
     req = urllib.request.Request(
-        "https://api.clockify.me/api/v1" + path, headers={"X-Api-Key": key}
+        "https://api.clockify.me/api/v1" + path,
+        headers={"X-Api-Key": key, "User-Agent": "traqer-dashboard"},
     )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        # 429: el plan gratis de Clockify permite 30 consultas por hora, y cada corrida usa una por integrante más una
+        sys.exit(f"Clockify respondió {e.code} en {path}: {e.read()[:300].decode(errors='replace')}")
 
 
 def hours(iso):
