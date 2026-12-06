@@ -1084,7 +1084,7 @@
   "fecha": "2026-12-02",
   "semana": "2026-11-30",
   "persona": "Nicolás",
-  "horas": 2.5,
+  "horas": 3.0,
   "tipo": "Documentacion",
   "tarea": "Revision",
   "etiquetas": "",
@@ -1114,6 +1114,18 @@
   "etiquetas": "",
   "cards": "TES-37",
   "descripcion": "TES-37"
+ },
+ {
+  "id": "6b1581b3bfcd9e97b5a9207a",
+  "fecha": "2026-12-02",
+  "semana": "2026-11-30",
+  "persona": "Sofía",
+  "horas": 1.0,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "",
+  "cards": "TES-54",
+  "descripcion": "TES-54"
  },
  {
   "id": "6b133ff96187524e5bea14a4",
@@ -1228,7 +1240,7 @@
   "fecha": "2026-12-03",
   "semana": "2026-11-30",
   "persona": "Nicolás",
-  "horas": 1.0,
+  "horas": 2.0,
   "tipo": "Arquitectura",
   "tarea": "Analisis",
   "etiquetas": "",
@@ -1270,5 +1282,17 @@
   "etiquetas": "",
   "cards": "TES-37",
   "descripcion": "TES-37"
+ },
+ {
+  "id": "6b158187a6b2a76046af50d9",
+  "fecha": "2026-12-04",
+  "semana": "2026-11-30",
+  "persona": "Nicolás",
+  "horas": 2.0,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "",
+  "cards": "TES-56",
+  "descripcion": "TES-56"
  }
 ]

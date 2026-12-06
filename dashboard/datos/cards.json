@@ -370,15 +370,15 @@
  {
   "clave": "TES-54",
   "titulo": "Juntar y organizar las métricas para la primera revisión",
-  "estado": "In Progress",
-  "asignado": "Facundo",
+  "estado": "In Review",
+  "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-54"
  },
  {
   "clave": "TES-55",
   "titulo": "Hacer la presentación de la primera revisión",
-  "estado": "In Progress",
+  "estado": "In Review",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-55"
@@ -386,8 +386,8 @@
  {
   "clave": "TES-56",
   "titulo": "Hacer el guion de la primera revisión",
-  "estado": "In Progress",
-  "asignado": "",
+  "estado": "In Review",
+  "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-56"
  }
