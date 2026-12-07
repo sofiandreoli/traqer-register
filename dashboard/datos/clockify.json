@@ -1294,5 +1294,53 @@
   "etiquetas": "",
   "cards": "TES-56",
   "descripcion": "TES-56"
+ },
+ {
+  "id": "6b15f498bfcd9e97b57c977b",
+  "fecha": "2026-12-06",
+  "semana": "2026-11-30",
+  "persona": "Agustín",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "",
+  "cards": "TES-57",
+  "descripcion": "TES-57"
+ },
+ {
+  "id": "6b15f4976187524e5b8a74f0",
+  "fecha": "2026-12-06",
+  "semana": "2026-11-30",
+  "persona": "Facundo",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "",
+  "cards": "TES-57",
+  "descripcion": "TES-57"
+ },
+ {
+  "id": "6b15f4961dafc9a0cf6d4da5",
+  "fecha": "2026-12-06",
+  "semana": "2026-11-30",
+  "persona": "Nicolás",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "",
+  "cards": "TES-57",
+  "descripcion": "TES-57"
+ },
+ {
+  "id": "6b15f496e80dc674195debcf",
+  "fecha": "2026-12-06",
+  "semana": "2026-11-30",
+  "persona": "Sofía",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "",
+  "cards": "TES-57",
+  "descripcion": "TES-57"
  }
 ]
