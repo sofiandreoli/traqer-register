@@ -218,7 +218,7 @@
  {
   "clave": "TES-35",
   "titulo": "Propuesta y validación con Urudata",
-  "estado": "Done",
+  "estado": "To Do",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-35"
@@ -250,16 +250,16 @@
  {
   "clave": "TES-39",
   "titulo": "Presentar la propuesta a Urudata",
-  "estado": "Selected for development",
+  "estado": "Done",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-39"
  },
  {
   "clave": "TES-40",
-  "titulo": "Aplicar el feedback de Urudata",
+  "titulo": "Registrar el feedback de Urudata en la documentación",
   "estado": "To Do",
-  "asignado": "",
+  "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-40"
  },
@@ -354,7 +354,7 @@
  {
   "clave": "TES-52",
   "titulo": "Primera revisión",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-52"
@@ -398,5 +398,93 @@
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-57"
+ },
+ {
+  "clave": "TES-58",
+  "titulo": "Analizar y aplicar feedback de la revision",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-58"
+ },
+ {
+  "clave": "TES-59",
+  "titulo": "Preparar la presentación de la propuesta a Urudata",
+  "estado": "Backlog",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-59"
+ },
+ {
+  "clave": "TES-60",
+  "titulo": "Preparación del desarrollo",
+  "estado": "To Do",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-60"
+ },
+ {
+  "clave": "TES-61",
+  "titulo": "Ajustar épicas, historias y requerimientos con el feedback del 10/12",
+  "estado": "To Do",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-61"
+ },
+ {
+  "clave": "TES-62",
+  "titulo": "Ajustar el prototipo",
+  "estado": "To Do",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-62"
+ },
+ {
+  "clave": "TES-63",
+  "titulo": "Análisis de costos de Azure y AWS",
+  "estado": "To Do",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-63"
+ },
+ {
+  "clave": "TES-64",
+  "titulo": "Evaluar Vercel y AWS Amplify",
+  "estado": "To Do",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-64"
+ },
+ {
+  "clave": "TES-65",
+  "titulo": "Preparar la reunión de ambientes",
+  "estado": "To Do",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-65"
+ },
+ {
+  "clave": "TES-66",
+  "titulo": "Investigar las integraciones",
+  "estado": "To Do",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-66"
+ },
+ {
+  "clave": "TES-67",
+  "titulo": "Actualizar el roadmap de los primeros sprints sin accesos",
+  "estado": "To Do",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-67"
+ },
+ {
+  "clave": "TES-68",
+  "titulo": "Investigar la IA de la estimación",
+  "estado": "To Do",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-68"
  }
 ]
