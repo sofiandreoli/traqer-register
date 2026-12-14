@@ -1542,7 +1542,7 @@
   "persona": "Agustín",
   "horas": 2.5,
   "tipo": "Reunion",
-  "tarea": "Cliente",
+  "tarea": "Equipo",
   "etiquetas": "",
   "cards": "TES-40",
   "descripcion": "TES-40"
@@ -1554,7 +1554,7 @@
   "persona": "Facundo",
   "horas": 2.5,
   "tipo": "Reunion",
-  "tarea": "Cliente",
+  "tarea": "Equipo",
   "etiquetas": "",
   "cards": "TES-40",
   "descripcion": "TES-40"
@@ -1566,7 +1566,7 @@
   "persona": "Nicolás",
   "horas": 2.5,
   "tipo": "Reunion",
-  "tarea": "Cliente",
+  "tarea": "Equipo",
   "etiquetas": "",
   "cards": "TES-40",
   "descripcion": "TES-40"
