@@ -486,5 +486,13 @@
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-68"
+ },
+ {
+  "clave": "TES-69",
+  "titulo": "Volver a analizar si el plugin corre en la nube",
+  "estado": "To Do",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-69"
  }
 ]

@@ -1594,5 +1594,41 @@
   "etiquetas": "",
   "cards": "",
   "descripcion": "Planning"
+ },
+ {
+  "id": "6b20603a25a860cf8c7d87ba",
+  "fecha": "2026-12-12",
+  "semana": "2026-12-07",
+  "persona": "Nicolás",
+  "horas": 2.0,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "TES-65",
+  "descripcion": "TES-65"
+ },
+ {
+  "id": "6b2060653fa6bd3e0cc071ae",
+  "fecha": "2026-12-13",
+  "semana": "2026-12-07",
+  "persona": "Nicolás",
+  "horas": 2.25,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "TES-64",
+  "descripcion": "TES-64"
+ },
+ {
+  "id": "6b20604d3fa6bd3e0cbfc880",
+  "fecha": "2026-12-14",
+  "semana": "2026-12-14",
+  "persona": "Nicolás",
+  "horas": 2.0,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "TES-63",
+  "descripcion": "TES-63"
  }
 ]
