@@ -1630,5 +1630,17 @@
   "etiquetas": "",
   "cards": "TES-63",
   "descripcion": "TES-63"
+ },
+ {
+  "id": "6b21f376b70593b78064e74b",
+  "fecha": "2026-12-15",
+  "semana": "2026-12-14",
+  "persona": "Sofía",
+  "horas": 3.0,
+  "tipo": "Desarrollo",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-62",
+  "descripcion": "TES-62"
  }
 ]
