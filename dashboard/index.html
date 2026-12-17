@@ -95,10 +95,6 @@
       <span class="tq-label">Promedio por persona por semana</span>
       <span class="tq-big" data-draw="t-prom" data-source="resumen" data-field="promedio_semanal" data-row="0">—</span>
     </div>
-    <div class="tq-tile" id="tile-promedio-sin-viaje">
-      <span class="tq-label">Promedio sin las semanas del viaje</span>
-      <span class="tq-big" data-draw="t-prom-sp" data-source="resumen" data-field="promedio_sin_pausa" data-row="0">—</span>
-    </div>
     <div class="tq-tile" id="tile-cliente">
       <span class="tq-label">Horas con el cliente</span>
       <span class="tq-big" data-draw="t-cliente" data-source="resumen" data-field="horas_cliente" data-row="0">—</span>
@@ -120,7 +116,7 @@
       <h2 class="tq-h2">Horas por persona</h2>
       <div class="tq-tablewrap">
         <table class="tq-table" data-source="por_persona" data-row-key="persona">
-          <thead><tr><th data-field="persona">Integrante</th><th class="num" data-field="horas">Total</th><th class="num" data-field="promedio_semanal">Promedio semanal</th><th class="num" data-field="promedio_sin_pausa">Promedio sin viaje</th><th>Asignados</th></tr></thead>
+          <thead><tr><th data-field="persona">Integrante</th><th class="num" data-field="horas">Total</th><th class="num" data-field="promedio_semanal">Promedio semanal</th><th>Asignados</th></tr></thead>
           <tbody data-draw="personas"></tbody>
         </table>
       </div>
@@ -185,7 +181,7 @@
     <summary>Cómo se calcula cada número</summary>
     <ul>
       <li>Las semanas van de lunes a domingo, en hora de Montevideo. Se cuentan desde la semana de la primera reunión de seguimiento con Gastón (14/10) hasta la semana de la fecha de corte, incluidas las semanas sin horas. Lo registrado antes no cuenta.</li>
-      <li>El promedio por persona divide las horas entre los cuatro integrantes, aunque alguno no haya cargado nada esa semana. El promedio sin las semanas del viaje saca esas semanas y sus horas de la cuenta. Los dos promedios cuentan solo semanas cerradas: la semana en curso entra recién cuando la fecha de corte es domingo.</li>
+      <li>El promedio por persona divide las horas entre los cuatro integrantes, aunque alguno no haya cargado nada esa semana. Las semanas del viaje cuentan como cualquier otra. El promedio cuenta solo semanas cerradas: la semana en curso entra recién cuando la fecha de corte es domingo.</li>
       <li>Las horas con el cliente son los registros con la tarea Cliente en Clockify. Si van tres a una reunión de una hora, cuentan tres horas.</li>
       <li>La card sale de la clave en la descripción del registro: TES-12 en Jira y AB#123 cuando pasemos a Azure DevOps.</li>
       <li>Las ceremonias que no se cargan en Clockify se suman solas: 1 hora de Planning y 1 hora de reunión con Gastón por integrante, todas las semanas desde el inicio, salvo las semanas sin ceremonias (el viaje de 3 integrantes del 4 al 15/11). Están en <code>dashboard/datos/ceremonias.json</code> y <code>dashboard/datos/pausas.json</code>.</li>
@@ -222,10 +218,10 @@
   });
 
   dash.calc('resumen', {
-    inputs: ['horas', 'pausas', 'corte'],
+    inputs: ['horas', 'corte'],
     title: 'Resumen de horas',
-    description: 'Promedio por persona por semana (con y sin las semanas del viaje), última semana, total y horas con el cliente.',
-    fn: (horas, pausas, corte) => {
+    description: 'Promedio por persona por semana, última semana, total y horas con el cliente.',
+    fn: (horas, corte) => {
       const c = corte[0];
       if (!c) return [];
       const r1 = (x) => Math.round(x * 10) / 10;
@@ -240,12 +236,8 @@
       const recientes = horas.filter((h) => h.fecha >= desde && h.fecha <= c.fecha_corte);
       const cliente = horas.filter((h) => h.tarea === 'Cliente');
       const cerradas = horas.filter((h) => h.semana <= ultimaCerrada);
-      const enPausa = new Set(pausas.map((p) => p.semana).filter((w) => w >= c.inicio && w <= ultimaCerrada));
-      const semanasSinPausa = semanas - enPausa.size;
       return [{
         semanas,
-        semanas_sin_pausa: semanasSinPausa,
-        promedio_sin_pausa: r1(suma(cerradas.filter((h) => !enPausa.has(h.semana))) / personas / Math.max(1, semanasSinPausa)),
         personas,
         horas_totales: r1(suma(horas)),
         promedio_semanal: r1(suma(cerradas) / personas / Math.max(1, semanas)),
@@ -283,10 +275,10 @@
   });
 
   dash.calc('por_persona', {
-    inputs: ['horas', 'pausas', 'corte'],
+    inputs: ['horas', 'corte'],
     title: 'Horas por persona',
-    description: 'Total de cada integrante, su promedio semanal con y sin las semanas del viaje, y sus horas de la última semana.',
-    fn: (horas, pausas, corte) => {
+    description: 'Total de cada integrante, su promedio semanal y sus horas de la última semana.',
+    fn: (horas, corte) => {
       const c = corte[0];
       if (!c) return [];
       const DAY = 864e5;
@@ -294,16 +286,13 @@
       const domingo = new Date(Date.parse(c.fecha_corte)).getUTCDay() === 0;
       const ultimaCerrada = domingo ? c.semana_corte : new Date(Date.parse(c.semana_corte) - 7 * DAY).toISOString().slice(0, 10);
       const semanas = Math.max(1, Math.round((Date.parse(ultimaCerrada) - Date.parse(c.inicio)) / (7 * DAY)) + 1);
-      const enPausa = new Set(pausas.map((p) => p.semana).filter((w) => w >= c.inicio && w <= ultimaCerrada));
-      const semanasSinPausa = Math.max(1, semanas - enPausa.size);
       const r1 = (x) => Math.round(x * 10) / 10;
       const nombres = [...new Set(horas.map((h) => h.persona))];
       return nombres.map((persona) => {
         const mias = horas.filter((h) => h.persona === persona);
         const total = mias.reduce((s, h) => s + Number(h.horas), 0);
         const cerradas = mias.filter((h) => h.semana <= ultimaCerrada).reduce((s, h) => s + Number(h.horas), 0);
-        const sinPausa = mias.filter((h) => h.semana <= ultimaCerrada && !enPausa.has(h.semana)).reduce((s, h) => s + Number(h.horas), 0);
-        return { persona, horas: r1(total), promedio_semanal: r1(cerradas / semanas), promedio_sin_pausa: r1(sinPausa / semanasSinPausa) };
+        return { persona, horas: r1(total), promedio_semanal: r1(cerradas / semanas) };
       }).sort((a, b) => b.horas - a.horas);
     },
   });
@@ -444,7 +433,6 @@
   dash.draw('sincard', (el) => texto(el, 'resumen', fH, 'horas_sin_card_2sem'));
 
   dash.draw('t-prom', (el) => texto(el, 'resumen', fH, 'promedio_semanal'));
-  dash.draw('t-prom-sp', (el) => texto(el, 'resumen', fH, 'promedio_sin_pausa'));
   dash.draw('t-cliente', (el) => texto(el, 'resumen', fH, 'horas_cliente'));
   dash.draw('t-cliente-n', (el) => texto(el, 'resumen', (n) => n + (n === 1 ? ' reunión' : ' reuniones'), 'reuniones_cliente'));
   dash.draw('t-total', (el) => texto(el, 'resumen', fH, 'horas_totales'));
@@ -554,12 +542,11 @@
 
   dash.draw('personas', (el) => {
     const asignadas = fila('cards_asignadas');
-    for (const r of filas(el, 'por_persona', 5, 'No hay horas cargadas.')) {
+    for (const r of filas(el, 'por_persona', 4, 'No hay horas cargadas.')) {
       const tr = el.insertRow();
       celda(tr, r.persona, 'key');
       celda(tr, fH(r.horas), 'num');
       celda(tr, fH(r.promedio_semanal), 'num');
-      celda(tr, fH(r.promedio_sin_pausa), 'num');
       const td = tr.insertCell();
       const box = document.createElement('div');
       box.className = 'tq-links';
