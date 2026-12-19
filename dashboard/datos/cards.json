@@ -442,7 +442,7 @@
  {
   "clave": "TES-63",
   "titulo": "Análisis de costos de Azure y AWS",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-63"
@@ -450,7 +450,7 @@
  {
   "clave": "TES-64",
   "titulo": "Evaluar Vercel y AWS Amplify",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-64"
@@ -458,7 +458,7 @@
  {
   "clave": "TES-65",
   "titulo": "Preparar la reunión de ambientes",
-  "estado": "To Do",
+  "estado": "In Progress",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-65"
@@ -466,7 +466,7 @@
  {
   "clave": "TES-66",
   "titulo": "Investigar las integraciones",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-66"
@@ -474,7 +474,7 @@
  {
   "clave": "TES-67",
   "titulo": "Actualizar el roadmap de los primeros sprints sin accesos",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-67"

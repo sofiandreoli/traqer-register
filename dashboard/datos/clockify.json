@@ -1642,5 +1642,29 @@
   "etiquetas": "",
   "cards": "TES-62",
   "descripcion": "TES-62"
+ },
+ {
+  "id": "6b25c7c3067e1beec0420f0d",
+  "fecha": "2026-12-18",
+  "semana": "2026-12-14",
+  "persona": "Facundo",
+  "horas": 1.0,
+  "tipo": "Documentacion",
+  "tarea": "RoadMap",
+  "etiquetas": "",
+  "cards": "TES-67",
+  "descripcion": "TES-67"
+ },
+ {
+  "id": "6b25c7ad067e1beec041e0ed",
+  "fecha": "2026-12-18",
+  "semana": "2026-12-14",
+  "persona": "Facundo",
+  "horas": 1.0,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "TES-66",
+  "descripcion": "TES-66"
  }
 ]
