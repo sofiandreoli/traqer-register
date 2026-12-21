@@ -258,7 +258,7 @@
  {
   "clave": "TES-40",
   "titulo": "Registrar el feedback de Urudata en la documentación",
-  "estado": "In Review",
+  "estado": "Done",
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-40"
@@ -426,7 +426,7 @@
  {
   "clave": "TES-61",
   "titulo": "Ajustar épicas, historias y requerimientos con el feedback del 10/12",
-  "estado": "In Review",
+  "estado": "Done",
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-61"
@@ -434,7 +434,7 @@
  {
   "clave": "TES-62",
   "titulo": "Ajustar el prototipo",
-  "estado": "In Review",
+  "estado": "Done",
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-62"
@@ -458,7 +458,7 @@
  {
   "clave": "TES-65",
   "titulo": "Preparar la reunión de ambientes",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-65"
@@ -482,7 +482,7 @@
  {
   "clave": "TES-68",
   "titulo": "Investigar la IA de la estimación",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-68"
@@ -490,7 +490,7 @@
  {
   "clave": "TES-69",
   "titulo": "Volver a analizar si el plugin corre en la nube",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-69"

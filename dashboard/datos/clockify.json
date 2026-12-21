@@ -1636,12 +1636,24 @@
   "fecha": "2026-12-15",
   "semana": "2026-12-14",
   "persona": "Sofía",
-  "horas": 3.0,
+  "horas": 4.5,
   "tipo": "Desarrollo",
   "tarea": "Sin tarea",
   "etiquetas": "",
   "cards": "TES-62",
   "descripcion": "TES-62"
+ },
+ {
+  "id": "6b28b6dd9ffa2979bf96d73e",
+  "fecha": "2026-12-17",
+  "semana": "2026-12-14",
+  "persona": "Sofía",
+  "horas": 4.0,
+  "tipo": "Desarrollo",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-68",
+  "descripcion": "TES-68"
  },
  {
   "id": "6b25c7c3067e1beec0420f0d",
