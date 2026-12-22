@@ -494,5 +494,69 @@
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-69"
+ },
+ {
+  "clave": "TES-70",
+  "titulo": "Pedir a Urudata los accesos y permisos que faltan",
+  "estado": "To Do",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-70"
+ },
+ {
+  "clave": "TES-71",
+  "titulo": "Mandar a Urudata los cambios de la propuesta y el prototipo",
+  "estado": "To Do",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-71"
+ },
+ {
+  "clave": "TES-72",
+  "titulo": "Configurar el tablero en Azure DevOps y actualizar las fechas del roadmap",
+  "estado": "To Do",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-72"
+ },
+ {
+  "clave": "TES-73",
+  "titulo": "Cargar las historias de los sprints 0 y 1",
+  "estado": "To Do",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-73"
+ },
+ {
+  "clave": "TES-74",
+  "titulo": "Crear el repo de traQer en un GitHub propio",
+  "estado": "To Do",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-74"
+ },
+ {
+  "clave": "TES-75",
+  "titulo": "Armar el esqueleto del backend y el frontend",
+  "estado": "To Do",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-75"
+ },
+ {
+  "clave": "TES-76",
+  "titulo": "Configurar traqer-skills en el repo",
+  "estado": "To Do",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-76"
+ },
+ {
+  "clave": "TES-77",
+  "titulo": "Probar el plugin de punta a punta",
+  "estado": "To Do",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-77"
  }
 ]
