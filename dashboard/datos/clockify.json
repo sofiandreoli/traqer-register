@@ -1678,5 +1678,29 @@
   "etiquetas": "",
   "cards": "TES-66",
   "descripcion": "TES-66"
+ },
+ {
+  "id": "6b2abc76ce580cddb3216614",
+  "fecha": "2026-12-21",
+  "semana": "2026-12-21",
+  "persona": "Agustín",
+  "horas": 1.0,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-70",
+  "descripcion": "TES-70"
+ },
+ {
+  "id": "6b2abc764b179bc7a62822fe",
+  "fecha": "2026-12-22",
+  "semana": "2026-12-21",
+  "persona": "Nicolás",
+  "horas": 0.5,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "TES-74",
+  "descripcion": "TES-74"
  }
 ]

@@ -529,7 +529,7 @@
  },
  {
   "clave": "TES-74",
-  "titulo": "Crear el repo de traQer en un GitHub propio",
+  "titulo": "Crear el repo y dar accesos",
   "estado": "To Do",
   "asignado": "Nicolás",
   "origen": "Jira",
