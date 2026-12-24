@@ -498,7 +498,7 @@
  {
   "clave": "TES-70",
   "titulo": "Pedir a Urudata los accesos y permisos que faltan",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-70"
@@ -506,7 +506,7 @@
  {
   "clave": "TES-71",
   "titulo": "Mandar a Urudata los cambios de la propuesta y el prototipo",
-  "estado": "To Do",
+  "estado": "In Progress",
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-71"
@@ -514,7 +514,7 @@
  {
   "clave": "TES-72",
   "titulo": "Configurar el tablero en Azure DevOps y actualizar las fechas del roadmap",
-  "estado": "To Do",
+  "estado": "In Progress",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-72"
@@ -522,7 +522,7 @@
  {
   "clave": "TES-73",
   "titulo": "Cargar las historias de los sprints 0 y 1",
-  "estado": "To Do",
+  "estado": "In Progress",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-73"
@@ -530,7 +530,7 @@
  {
   "clave": "TES-74",
   "titulo": "Crear el repo y dar accesos",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-74"
@@ -538,7 +538,7 @@
  {
   "clave": "TES-75",
   "titulo": "Armar el esqueleto del backend y el frontend",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-75"
@@ -558,5 +558,45 @@
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-77"
+ },
+ {
+  "clave": "TES-78",
+  "titulo": "Definir las reglas de arquitectura para los agentes",
+  "estado": "To Do",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-78"
+ },
+ {
+  "clave": "TES-79",
+  "titulo": "Cerrar el inner y el outer loop y fundamentar la forma de trabajo",
+  "estado": "To Do",
+  "asignado": "Sofía",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-79"
+ },
+ {
+  "clave": "TES-80",
+  "titulo": "Fundamentar las fechas del roadmap y la dedicación",
+  "estado": "To Do",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-80"
+ },
+ {
+  "clave": "TES-81",
+  "titulo": "Elegir las métricas de gestión y definir las tareas del equipo",
+  "estado": "To Do",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-81"
+ },
+ {
+  "clave": "TES-82",
+  "titulo": "Revisar el riesgo de alcance y definir qué deseables sumamos",
+  "estado": "To Do",
+  "asignado": "Agustín",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-82"
  }
 ]
