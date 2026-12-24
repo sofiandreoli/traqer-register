@@ -506,7 +506,7 @@
  {
   "clave": "TES-71",
   "titulo": "Mandar a Urudata los cambios de la propuesta y el prototipo",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-71"
@@ -514,7 +514,7 @@
  {
   "clave": "TES-72",
   "titulo": "Configurar el tablero en Azure DevOps y actualizar las fechas del roadmap",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-72"
@@ -522,7 +522,7 @@
  {
   "clave": "TES-73",
   "titulo": "Cargar las historias de los sprints 0 y 1",
-  "estado": "In Progress",
+  "estado": "Done",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-73"
@@ -546,7 +546,7 @@
  {
   "clave": "TES-76",
   "titulo": "Configurar traqer-skills en el repo",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-76"
@@ -554,7 +554,7 @@
  {
   "clave": "TES-77",
   "titulo": "Probar el plugin de punta a punta",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-77"
@@ -562,7 +562,7 @@
  {
   "clave": "TES-78",
   "titulo": "Definir las reglas de arquitectura para los agentes",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Nicolás",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-78"
@@ -570,7 +570,7 @@
  {
   "clave": "TES-79",
   "titulo": "Cerrar el inner y el outer loop y fundamentar la forma de trabajo",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Sofía",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-79"
@@ -578,7 +578,7 @@
  {
   "clave": "TES-80",
   "titulo": "Fundamentar las fechas del roadmap y la dedicación",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-80"
@@ -586,7 +586,7 @@
  {
   "clave": "TES-81",
   "titulo": "Elegir las métricas de gestión y definir las tareas del equipo",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-81"
@@ -594,7 +594,7 @@
  {
   "clave": "TES-82",
   "titulo": "Revisar el riesgo de alcance y definir qué deseables sumamos",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-82"
