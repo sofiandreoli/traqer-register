@@ -598,5 +598,13 @@
   "asignado": "Agustín",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-82"
+ },
+ {
+  "clave": "TES-83",
+  "titulo": "Actualizar plan de riesgos",
+  "estado": "Done",
+  "asignado": "Facundo",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-83"
  }
 ]
