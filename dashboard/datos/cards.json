@@ -218,7 +218,7 @@
  {
   "clave": "TES-35",
   "titulo": "Propuesta y validación con Urudata",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-35"
@@ -418,7 +418,7 @@
  {
   "clave": "TES-60",
   "titulo": "Preparación del desarrollo",
-  "estado": "To Do",
+  "estado": "Done",
   "asignado": "",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-60"
@@ -606,5 +606,21 @@
   "asignado": "Facundo",
   "origen": "Jira",
   "url": "https://tesis-urudata.atlassian.net/browse/TES-83"
+ },
+ {
+  "clave": "TES-84",
+  "titulo": "Decidir stack de tecnologias",
+  "estado": "Done",
+  "asignado": "Nicolás",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-84"
+ },
+ {
+  "clave": "TES-85",
+  "titulo": "Ver y analizar feedback de Gaston",
+  "estado": "Done",
+  "asignado": "",
+  "origen": "Jira",
+  "url": "https://tesis-urudata.atlassian.net/browse/TES-85"
  }
 ]

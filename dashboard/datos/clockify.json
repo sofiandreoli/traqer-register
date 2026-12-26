@@ -1760,8 +1760,8 @@
   "tipo": "Arquitectura",
   "tarea": "Analisis",
   "etiquetas": "",
-  "cards": "",
-  "descripcion": "Analsis stack tecnologias"
+  "cards": "TES-84",
+  "descripcion": "TES-84"
  },
  {
   "id": "6b2d747e9c5a7c4033150e48",
@@ -1788,6 +1788,30 @@
   "descripcion": "TES-70"
  },
  {
+  "id": "6b2fc9f09c5a7c4033f4388b",
+  "fecha": "2026-12-21",
+  "semana": "2026-12-21",
+  "persona": "Facundo",
+  "horas": 2.0,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "construcción",
+  "cards": "TES-66",
+  "descripcion": "TES-66"
+ },
+ {
+  "id": "6b2f5053f50c223158f28a9d",
+  "fecha": "2026-12-21",
+  "semana": "2026-12-21",
+  "persona": "Sofía",
+  "horas": 2.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-85",
+  "descripcion": "TES-85"
+ },
+ {
   "id": "6b2c3a1b487da90c7660b58d",
   "fecha": "2026-12-22",
   "semana": "2026-12-21",
@@ -1798,6 +1822,18 @@
   "etiquetas": "",
   "cards": "TES-71",
   "descripcion": "TES-71"
+ },
+ {
+  "id": "6b2fca0ff6f03ad0e6fc30da",
+  "fecha": "2026-12-22",
+  "semana": "2026-12-21",
+  "persona": "Facundo",
+  "horas": 2.0,
+  "tipo": "Documentacion",
+  "tarea": "RoadMap",
+  "etiquetas": "gestión",
+  "cards": "TES-72",
+  "descripcion": "TES-72"
  },
  {
   "id": "6b2abc764b179bc7a62822fe",
@@ -1824,6 +1860,42 @@
   "descripcion": "TES-71"
  },
  {
+  "id": "6b2f87d98ba813dbee8f1a82",
+  "fecha": "2026-12-23",
+  "semana": "2026-12-21",
+  "persona": "Sofía",
+  "horas": 1.5,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "TES-85",
+  "descripcion": "TES-85"
+ },
+ {
+  "id": "6b2fca3df6f03ad0e6fc3b97",
+  "fecha": "2026-12-24",
+  "semana": "2026-12-21",
+  "persona": "Facundo",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "RoadMap",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3223"
+ },
+ {
+  "id": "6b2fca26f6f03ad0e6fc33e6",
+  "fecha": "2026-12-24",
+  "semana": "2026-12-21",
+  "persona": "Facundo",
+  "horas": 2.5,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3210"
+ },
+ {
   "id": "6b2d95a2f6f03ad0e63579d8",
   "fecha": "2026-12-24",
   "semana": "2026-12-21",
@@ -1834,5 +1906,89 @@
   "etiquetas": "",
   "cards": "",
   "descripcion": "3198"
+ },
+ {
+  "id": "6b2f3c5df6f03ad0e6d7b347",
+  "fecha": "2026-12-25",
+  "semana": "2026-12-21",
+  "persona": "Sofía",
+  "horas": 4.0,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3214"
+ },
+ {
+  "id": "6b2fca8be27a30e63353e524",
+  "fecha": "2026-12-26",
+  "semana": "2026-12-21",
+  "persona": "Facundo",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "Sin tarea",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3216"
+ },
+ {
+  "id": "6b2fca7a741d94b47334faea",
+  "fecha": "2026-12-26",
+  "semana": "2026-12-21",
+  "persona": "Facundo",
+  "horas": 1.0,
+  "tipo": "Documentacion",
+  "tarea": "RoadMap",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3223"
+ },
+ {
+  "id": "6b2fca649c5a7c4033f454b2",
+  "fecha": "2026-12-26",
+  "semana": "2026-12-21",
+  "persona": "Facundo",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "RoadMap",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3215"
+ },
+ {
+  "id": "6b2fddce509a4904b96480ee",
+  "fecha": "2026-12-26",
+  "semana": "2026-12-21",
+  "persona": "Nicolás",
+  "horas": 3.0,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b2f4c745e371d6da279adfa",
+  "fecha": "2026-12-26",
+  "semana": "2026-12-21",
+  "persona": "Nicolás",
+  "horas": 1.0,
+  "tipo": "Desarrollo",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3226"
+ },
+ {
+  "id": "6b2f4c109c5a7c4033d46236",
+  "fecha": "2026-12-26",
+  "semana": "2026-12-21",
+  "persona": "Sofía",
+  "horas": 1.0,
+  "tipo": "Desarrollo",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3225"
  }
 ]
