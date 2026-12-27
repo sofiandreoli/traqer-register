@@ -1980,6 +1980,30 @@
   "descripcion": "3226"
  },
  {
+  "id": "6b301fab9c5a7c40331073f7",
+  "fecha": "2026-12-26",
+  "semana": "2026-12-21",
+  "persona": "Sofía",
+  "horas": 1.0,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3214"
+ },
+ {
+  "id": "6b30099be27a30e6336a00b6",
+  "fecha": "2026-12-26",
+  "semana": "2026-12-21",
+  "persona": "Sofía",
+  "horas": 1.0,
+  "tipo": "Desarrollo",
+  "tarea": "Construir",
+  "etiquetas": "construcción",
+  "cards": "",
+  "descripcion": "3224"
+ },
+ {
   "id": "6b2f4c109c5a7c4033d46236",
   "fecha": "2026-12-26",
   "semana": "2026-12-21",
