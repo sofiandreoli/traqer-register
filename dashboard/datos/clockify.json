@@ -1632,6 +1632,18 @@
   "descripcion": "TES-63"
  },
  {
+  "id": "6b25c7c3067e1beec0420f0d",
+  "fecha": "2026-12-15",
+  "semana": "2026-12-14",
+  "persona": "Facundo",
+  "horas": 4.0,
+  "tipo": "Documentacion",
+  "tarea": "RoadMap",
+  "etiquetas": "",
+  "cards": "TES-67",
+  "descripcion": "TES-67"
+ },
+ {
   "id": "6b2d94c0509a4904b9998ff2",
   "fecha": "2026-12-15",
   "semana": "2026-12-14",
@@ -1740,18 +1752,6 @@
   "descripcion": "TES-66"
  },
  {
-  "id": "6b25c7c3067e1beec0420f0d",
-  "fecha": "2026-12-18",
-  "semana": "2026-12-14",
-  "persona": "Facundo",
-  "horas": 4.0,
-  "tipo": "Documentacion",
-  "tarea": "RoadMap",
-  "etiquetas": "",
-  "cards": "TES-67",
-  "descripcion": "TES-67"
- },
- {
   "id": "6b2d94f4e27a30e63391cbd2",
   "fecha": "2026-12-18",
   "semana": "2026-12-14",
@@ -1780,7 +1780,7 @@
   "fecha": "2026-12-21",
   "semana": "2026-12-21",
   "persona": "Agustín",
-  "horas": 1.0,
+  "horas": 2.0,
   "tipo": "Herramientas",
   "tarea": "Sin tarea",
   "etiquetas": "",
@@ -1816,7 +1816,7 @@
   "fecha": "2026-12-22",
   "semana": "2026-12-21",
   "persona": "Agustín",
-  "horas": 5.0,
+  "horas": 5.5,
   "tipo": "Documentacion",
   "tarea": "Sin tarea",
   "etiquetas": "",
@@ -1852,7 +1852,7 @@
   "fecha": "2026-12-23",
   "semana": "2026-12-21",
   "persona": "Agustín",
-  "horas": 3.0,
+  "horas": 3.5,
   "tipo": "Documentacion",
   "tarea": "Sin tarea",
   "etiquetas": "",
@@ -2050,5 +2050,17 @@
   "etiquetas": "retrabajo",
   "cards": "",
   "descripcion": "3228"
+ },
+ {
+  "id": "6b328322a8cf9894afba1401",
+  "fecha": "2026-12-28",
+  "semana": "2026-12-28",
+  "persona": "Sofía",
+  "horas": 1.0,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "construcción",
+  "cards": "",
+  "descripcion": "3197"
  }
 ]
