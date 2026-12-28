@@ -2014,5 +2014,41 @@
   "etiquetas": "",
   "cards": "",
   "descripcion": "3225"
+ },
+ {
+  "id": "6b316672f6f03ad0e6a1f37e",
+  "fecha": "2026-12-27",
+  "semana": "2026-12-21",
+  "persona": "Nicolás",
+  "horas": 3.5,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b31a3fd741d94b473f7e5a7",
+  "fecha": "2026-12-27",
+  "semana": "2026-12-21",
+  "persona": "Sofía",
+  "horas": 2.0,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "construcción",
+  "cards": "",
+  "descripcion": "3197"
+ },
+ {
+  "id": "6b316602f6f03ad0e6a1d4be",
+  "fecha": "2026-12-27",
+  "semana": "2026-12-21",
+  "persona": "Sofía",
+  "horas": 1.0,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "retrabajo",
+  "cards": "",
+  "descripcion": "3228"
  }
 ]
