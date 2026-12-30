@@ -2052,6 +2052,54 @@
   "descripcion": "3228"
  },
  {
+  "id": "6b34724ca6eee411a03c2ca5",
+  "fecha": "2026-12-28",
+  "semana": "2026-12-28",
+  "persona": "Agustín",
+  "horas": 2.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b34724d0d31b84807820af9",
+  "fecha": "2026-12-28",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 2.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b34724ea6eee411a03c30cd",
+  "fecha": "2026-12-28",
+  "semana": "2026-12-28",
+  "persona": "Nicolás",
+  "horas": 2.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b34724ba6eee411a03c2c94",
+  "fecha": "2026-12-28",
+  "semana": "2026-12-28",
+  "persona": "Sofía",
+  "horas": 2.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
   "id": "6b328322a8cf9894afba1401",
   "fecha": "2026-12-28",
   "semana": "2026-12-28",
@@ -2062,5 +2110,65 @@
   "etiquetas": "construcción",
   "cards": "",
   "descripcion": "3197"
+ },
+ {
+  "id": "6b347327109c2695010c2052",
+  "fecha": "2026-12-29",
+  "semana": "2026-12-28",
+  "persona": "Agustín",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "retrabajo",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b3473280d31b84807839bfe",
+  "fecha": "2026-12-29",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "retrabajo",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b3473299340f9da93b8774f",
+  "fecha": "2026-12-29",
+  "semana": "2026-12-28",
+  "persona": "Nicolás",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "retrabajo",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b3473271739710e40594265",
+  "fecha": "2026-12-29",
+  "semana": "2026-12-28",
+  "persona": "Sofía",
+  "horas": 1.0,
+  "tipo": "Reunion",
+  "tarea": "Equipo",
+  "etiquetas": "retrabajo",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b3473817fe1d79c661616af",
+  "fecha": "2026-12-29",
+  "semana": "2026-12-28",
+  "persona": "Sofía",
+  "horas": 1.5,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "construcción",
+  "cards": "",
+  "descripcion": "3212"
  }
 ]
