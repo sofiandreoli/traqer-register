@@ -2170,5 +2170,29 @@
   "etiquetas": "construcción",
   "cards": "",
   "descripcion": "3212"
+ },
+ {
+  "id": "6b364ad117975ce85e3c3094",
+  "fecha": "2026-12-30",
+  "semana": "2026-12-28",
+  "persona": "Agustín",
+  "horas": 3.0,
+  "tipo": "Documentacion",
+  "tarea": "Sin tarea",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3253"
+ },
+ {
+  "id": "6b364af26822caa96ee67dee",
+  "fecha": "2026-12-31",
+  "semana": "2026-12-28",
+  "persona": "Agustín",
+  "horas": 4.0,
+  "tipo": "Documentacion",
+  "tarea": "Sin tarea",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3253"
  }
 ]
