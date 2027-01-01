@@ -2136,6 +2136,30 @@
   "descripcion": "3227"
  },
  {
+  "id": "6b36a18417975ce85ecca178",
+  "fecha": "2026-12-29",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3212"
+ },
+ {
+  "id": "6b36a161ffac3402fb622e48",
+  "fecha": "2026-12-29",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 2.0,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3228"
+ },
+ {
   "id": "6b3473299340f9da93b8774f",
   "fecha": "2026-12-29",
   "semana": "2026-12-28",
@@ -2184,6 +2208,30 @@
   "descripcion": "3253"
  },
  {
+  "id": "6b36a1d51a962f5bdc481a49",
+  "fecha": "2026-12-30",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 1.5,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3228"
+ },
+ {
+  "id": "6b36a1b39cef0da501ee5b9f",
+  "fecha": "2026-12-30",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 2.0,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
   "id": "6b364af26822caa96ee67dee",
   "fecha": "2026-12-31",
   "semana": "2026-12-28",
@@ -2194,5 +2242,77 @@
   "etiquetas": "gestión",
   "cards": "",
   "descripcion": "3253"
+ },
+ {
+  "id": "6b36a2399cef0da501eec024",
+  "fecha": "2026-12-31",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 0.75,
+  "tipo": "Arquitectura",
+  "tarea": "Deployments",
+  "etiquetas": "construcción",
+  "cards": "",
+  "descripcion": "3200"
+ },
+ {
+  "id": "6b36a21bfa4aa99fa724e3f1",
+  "fecha": "2026-12-31",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 1.25,
+  "tipo": "Desarrollo",
+  "tarea": "Revisar y probar",
+  "etiquetas": "evaluación",
+  "cards": "",
+  "descripcion": "3229"
+ },
+ {
+  "id": "6b36a1f817975ce85ecd1709",
+  "fecha": "2026-12-31",
+  "semana": "2026-12-28",
+  "persona": "Facundo",
+  "horas": 1.0,
+  "tipo": "Documentacion",
+  "tarea": "Revision",
+  "etiquetas": "gestión",
+  "cards": "",
+  "descripcion": "3227"
+ },
+ {
+  "id": "6b369df89cef0da501ea91bb",
+  "fecha": "2026-12-31",
+  "semana": "2026-12-28",
+  "persona": "Nicolás",
+  "horas": 3.0,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3246"
+ },
+ {
+  "id": "6b3696369cef0da501dfe9a8",
+  "fecha": "2026-12-31",
+  "semana": "2026-12-28",
+  "persona": "Nicolás",
+  "horas": 2.0,
+  "tipo": "Herramientas",
+  "tarea": "Sin tarea",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3229"
+ },
+ {
+  "id": "6b3696f0ffac3402fb55d07d",
+  "fecha": "2026-12-31",
+  "semana": "2026-12-28",
+  "persona": "Nicolás",
+  "horas": 3.0,
+  "tipo": "Arquitectura",
+  "tarea": "Analisis",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3246"
  }
 ]
