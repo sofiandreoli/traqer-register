@@ -2314,5 +2314,17 @@
   "etiquetas": "",
   "cards": "",
   "descripcion": "3246"
+ },
+ {
+  "id": "6b38fe37ffac3402fb8e8c79",
+  "fecha": "2027-01-02",
+  "semana": "2026-12-28",
+  "persona": "Sofía",
+  "horas": 0.25,
+  "tipo": "Desarrollo",
+  "tarea": "Revisar y probar",
+  "etiquetas": "",
+  "cards": "",
+  "descripcion": "3200"
  }
 ]
